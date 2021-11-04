@@ -5,7 +5,7 @@ What is THE-CROSS?
 ------------------------------
 The THE-CROSS project is a **SMART TRAFFIC CONTROL SYSTEM** for the socially disadvantaged and emergency vehicles.
 
-### This project has two main purposes.
+### Two main purposes of THE-CROSS
 
 1) when there is a pedestrian on the crosswalk with little time left for the pedestrian signal,   
     Delay pedestrian signals so that pedestrians can pass safely.   
