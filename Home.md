@@ -34,6 +34,7 @@ Feature List
   - Unit Test
       - `test.py` : for the Unit Test
 
+    ### For more information, please read the [API document.](https://noodles8436.github.io/THE-CROSS/)
 
 Future Work
 ------------------------------
