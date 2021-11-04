@@ -13,3 +13,11 @@ The THE-CROSS project is a **SMART TRAFFIC CONTROL SYSTEM** for the socially dis
 2) if the ambulance is moving in the direction of the traffic light on the road with the vehicle signal just around the corner,   
     the vehicle signal is delayed until the ambulance passes by the traffic light.
 
+Feature List
+------------------------------
+
+Future Work
+------------------------------
+
+How To Contribute
+------------------------------
