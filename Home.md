@@ -15,7 +15,7 @@ The THE-CROSS project is a **SMART TRAFFIC CONTROL SYSTEM** for the socially dis
 
 Feature List
 ------------------------------
-<img src="https://github.com/noodles8436/THE-CROSS/blob/main/README_PHOTO/project_structure.png" width="900"/>
+<img src="https://github.com/noodles8436/THE-CROSS/blob/main/README_PHOTO/wiki_project_structure.png" width="900"/>
 
   - Client
     - `Client.py` : Used to run client programs ( = main.py )
