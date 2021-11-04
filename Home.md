@@ -38,3 +38,13 @@ Feature List
 
 Future Work
 ------------------------------
+  - This program should be linked to embedded devices.   
+    Through this, it is necessary to test whether it is possible to communicate with the actual traffic light control unit.   
+
+  - An interface capable of interworking with various traffic light control units should be implemented.   
+
+  - The performance of the learned object detection model should be improved.
+
+  - A guidebook should be made to link with the traffic light.
+
+  - A guidebook containing all the necessary things for this project and actual traffic lights to link should be created.
