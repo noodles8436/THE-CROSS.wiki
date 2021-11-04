@@ -15,6 +15,25 @@ The THE-CROSS project is a **SMART TRAFFIC CONTROL SYSTEM** for the socially dis
 
 Feature List
 ------------------------------
+<Picture>
+
+  - Client
+    - `Client.py` : Used to run client programs ( = main.py )
+    - 'main.py' : The core of the client program.
+    - `Camera.py` : used to receive real-time camera input.
+    - `DetectorConnector.py` : implemented a client socket for communicating with a server.
+    - `FileManager.py` : for storing and importing program setting values.
+    - `ImageUtils.py` : implemented Useful tools related to images
+    - `SirenDetector.py` : implemented siren sound detection.
+  
+  - Server
+      - `Server.py` :  used to start the server.
+      - `DetectorServer.py` : implemented a server for communicating with a client.
+      - `ImageDetector.py` : implemented the use of two object detection models.
+
+  - Unit Test
+      - `test.py` : for the Unit Test
+
 
 Future Work
 ------------------------------
