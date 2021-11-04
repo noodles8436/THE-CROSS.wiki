@@ -37,6 +37,3 @@ Feature List
 
 Future Work
 ------------------------------
-
-How To Contribute
-------------------------------
